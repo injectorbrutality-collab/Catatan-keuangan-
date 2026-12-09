@@ -1,0 +1,2 @@
+APP_ORIGIN=http://localhost:5173
+SESSION_SECRET=replace-with-at-least-32-random-characters

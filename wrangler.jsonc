@@ -1,13 +1,13 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "catat-uang",
+  "name": "catatan-keuangan",
   "main": "worker/index.ts",
   "compatibility_date": "2024-12-09",
   "compatibility_flags": ["nodejs_compat"],
   "vars": { "APP_ORIGIN": "https://GANTI-DENGAN-DOMAIN-ANDA" },
   "assets": { "directory": "./dist", "binding": "ASSETS", "not_found_handling": "single-page-application" },
   "d1_databases": [
-    { "binding": "DB", "database_name": "catat-uang-db", "database_id": "GANTI_DENGAN_DATABASE_ID", "migrations_dir": "drizzle" }
+    { "binding": "DB", "database_name": "catat-uang-db", "database_id": "97efbcf0-a450-4078-92d2-ca487624e77f", "migrations_dir": "drizzle" }
   ],
   "r2_buckets": [
     { "binding": "FILES", "bucket_name": "catat-uang-files" }
